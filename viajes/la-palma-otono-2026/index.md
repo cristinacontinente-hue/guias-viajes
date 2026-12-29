@@ -8,6 +8,7 @@ duracion: "8 días"
 viajeros: "Pareja"
 presupuesto: "Medio"
 valoracion: 5
+portada: imagenes/portada.jpg
 ideal_para: "Caminar entre volcanes y bosques, y ver el cielo más limpio de España"
 resumen: "La Isla Bonita en coche: laurisilva, volcanes recién nacidos, la Caldera de Taburiente, atardeceres sobre el mar de nubes y una noche de estrellas con guía."
 etiquetas: [naturaleza, senderismo, astroturismo, españa, islas, roadtrip]
@@ -49,6 +50,17 @@ gastos:
   - { concepto: "Alojamiento (7 noches)", icono: "🛏", importe: 565 }
   - { concepto: "Coche de alquiler (semana)", icono: "🚗", importe: 200 }
 gastos_nota: "para los dos. Faltan por sumar vuelos, comidas, gasolina y actividades"
+galeria:
+  - { archivo: imagenes/cascada-cubo-de-la-galga.jpg, texto: "Una cascada en la laurisilva del Cubo de la Galga" }
+  - { archivo: imagenes/playa-de-nogales.jpg, texto: "La Playa de Nogales y sus acantilados verdes" }
+  - { archivo: imagenes/atardecer-mar-de-nubes-llano-del-jable.jpg, texto: "Atardecer sobre el mar de nubes en el Llano del Jable" }
+  - { archivo: imagenes/observacion-estrellas-llano-del-jable.jpg, texto: "Preparando el telescopio para ver las estrellas" }
+  - { archivo: imagenes/atardecer-salinas-fuencaliente.jpg, texto: "Las Salinas y los faros de Fuencaliente al atardecer" }
+  - { archivo: imagenes/caldera-de-taburiente-cumbrecita.jpg, texto: "La Caldera de Taburiente desde La Cumbrecita" }
+  - { archivo: imagenes/telescopios-roque-de-los-muchachos.jpg, texto: "Caminando entre los telescopios del Roque" }
+  - { archivo: imagenes/portada.jpg, texto: "La Caldera y el mar de nubes desde el Roque de los Muchachos" }
+  - { archivo: imagenes/atardecer-roque-de-los-muchachos.jpg, texto: "Atardecer en el Roque de los Muchachos" }
+  - { archivo: imagenes/rocas-roque-de-los-muchachos.jpg, texto: "Nuestras sombras en las rocas del Roque, con la luna asomando" }
 ultima_revision: 2026-12-29
 ---
 
@@ -108,8 +120,13 @@ Volvimos a comer y a descansar a la casa, para coger fuerzas para la noche.
 > En el Llano del Jable, a unos 1.300 metros de altura, hace frío de noche en noviembre. Llevad abrigo, gorro y algo caliente.
 {: .ojo}
 
-<!-- FOTO: Atardecer con mar de nubes en el Llano del Jable -->
-<!-- FOTO: Cielo estrellado -->
+![Mirando una cascada entre helechos y laurisilva en el Cubo de la Galga](imagenes/cascada-cubo-de-la-galga-mirando.jpg)
+
+![La Playa de Nogales: arena negra, olas y acantilados cubiertos de verde](imagenes/playa-de-nogales.jpg)
+
+![Silueta frente al atardecer naranja sobre el mar de nubes en el Llano del Jable](imagenes/atardecer-mar-de-nubes-llano-del-jable.jpg)
+
+![El guía Starlight con su telescopio en el Llano del Jable, sobre la arena volcánica y con las nubes en el valle](imagenes/observacion-estrellas-llano-del-jable.jpg)
 
 ### Día 3: Cerámica, la ruta de los volcanes y las Salinas
 
@@ -128,7 +145,7 @@ Después, la **ruta desde el Volcán de San Antonio hasta el Faro de Fuencalient
 {: .ojo}
 
 <!-- FOTO: Ruta de los volcanes / Volcán Teneguía -->
-<!-- FOTO: Atardecer en las Salinas de Fuencaliente -->
+![Las Salinas de Fuencaliente al atardecer, con el faro rojo y blanco y el antiguo](imagenes/atardecer-salinas-fuencaliente.jpg)
 
 ### Día 4: Tazacorte, El Paso y la Caldera de Taburiente
 
@@ -142,7 +159,9 @@ Después, la **ruta desde el Volcán de San Antonio hasta el Faro de Fuencalient
 {: .ojo}
 
 <!-- FOTO: Mirador de El Time -->
-<!-- FOTO: La Caldera de Taburiente desde La Cumbrecita -->
+![Con los brazos abiertos frente a la Caldera de Taburiente, entre pinos canarios](imagenes/caldera-de-taburiente-brazos-abiertos.jpg)
+
+![Las paredes de la Caldera de Taburiente, cubiertas de pinar, desde La Cumbrecita](imagenes/caldera-de-taburiente-cumbrecita.jpg)
 
 ### Día 5: Roque de los Muchachos
 
@@ -158,8 +177,13 @@ Después, la **ruta desde el Volcán de San Antonio hasta el Faro de Fuencalient
 > Arriba hace frío y viento, sobre todo al atardecer: llevad abrigo, gorro y guantes. Bajad con cuidado de noche: la carretera tiene muchas curvas y, cerca de los telescopios, se conduce sin luces largas.
 {: .ojo}
 
-<!-- FOTO: Roque de los Muchachos -->
-<!-- FOTO: Atardecer sobre el mar de nubes en el Roque -->
+![Dos senderistas camino de los telescopios blancos del observatorio](imagenes/telescopios-roque-de-los-muchachos.jpg)
+
+![Vista desde el Roque: la Caldera a los pies y el mar de nubes hasta el horizonte](imagenes/portada.jpg)
+
+![Atardecer en el Roque de los Muchachos, con el sol sobre el mar de nubes](imagenes/atardecer-roque-de-los-muchachos.jpg)
+
+![Nuestras sombras sobre las rocas rojizas del Roque, con la luna en el cielo](imagenes/rocas-roque-de-los-muchachos.jpg)
 
 ### Día 6: Los Tilos, Barlovento y Charco Azul
 
@@ -188,6 +212,8 @@ Comimos sencillo y bien, sobre todo en **areperas**: en La Palma hay muchas, por
 > **Comer en casa también es un planazo.** Un día hicimos barbacoa en la casa rural, y por las noches cenábamos allí con la compra del supermercado. Para el día del Roque, llevad bocadillos: arriba no hay restaurantes.
 {: .truco}
 
+![Una papaya canaria partida por la mitad, en la mesa de la casa](imagenes/papaya-cena-en-casa.jpg)
+
 ## Dónde dormir
 
 - **Villa de Mazo**, al sureste: tranquila, cerca del aeropuerto y a medio camino entre Santa Cruz y el sur de los volcanes.
@@ -214,7 +240,7 @@ Pagamos **565 € por la semana completa**, para los dos.
 
 ## Galería
 
-<!-- FOTO: Pendiente de añadir las fotos del viaje -->
+{% include galeria.html %}
 
 ## Fuentes
 
