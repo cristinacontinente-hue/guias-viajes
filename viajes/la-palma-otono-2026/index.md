@@ -49,12 +49,13 @@ lugares:
 gastos:
   - { concepto: "Alojamiento (7 noches)", icono: "🛏", importe: 565 }
   - { concepto: "Coche de alquiler (semana)", icono: "🚗", importe: 200 }
-gastos_nota: "para los dos. Faltan por sumar vuelos, comidas, gasolina y actividades"
+  - { concepto: "Observación de estrellas", icono: "🔭", importe: 100 }
+gastos_nota: "para los dos. Faltan por sumar vuelos, comidas y gasolina"
 galeria:
   - { archivo: imagenes/cascada-cubo-de-la-galga.jpg, texto: "Una cascada en la laurisilva del Cubo de la Galga" }
   - { archivo: imagenes/playa-de-nogales.jpg, texto: "La Playa de Nogales y sus acantilados verdes" }
   - { archivo: imagenes/atardecer-mar-de-nubes-llano-del-jable.jpg, texto: "Atardecer sobre el mar de nubes en el Llano del Jable" }
-  - { archivo: imagenes/observacion-estrellas-llano-del-jable.jpg, texto: "Preparando el telescopio para ver las estrellas" }
+  - { archivo: imagenes/observacion-estrellas-llano-del-jable.jpg, texto: "Ovidiu, nuestro guía de estrellas, con su telescopio en el primer intento" }
   - { archivo: imagenes/atardecer-salinas-fuencaliente.jpg, texto: "Las Salinas y los faros de Fuencaliente al atardecer" }
   - { archivo: imagenes/caldera-de-taburiente-cumbrecita.jpg, texto: "La Caldera de Taburiente desde La Cumbrecita" }
   - { archivo: imagenes/telescopios-roque-de-los-muchachos.jpg, texto: "Caminando entre los telescopios del Roque" }
@@ -114,8 +115,11 @@ Volvimos a comer y a descansar a la casa, para coger fuerzas para la noche.
 
 🌙 **Atardecer y noche:** en el **Mirador astronómico del Llano del Jable**, en El Paso. Desde allí se ven el **volcán de Cumbre Vieja** y las nubes cubriendo el valle de Aridane. El atardecer con mar de nubes fue espectacular. Después hicimos la **observación de estrellas con un guía oficial**, una de las cosas que más nos gustaron del viaje.
 
-> La Palma es Reserva Starlight: su cielo está protegido por ley contra la contaminación lumínica. Contratad la observación con un **guía Starlight** acreditado: ellos llevan los telescopios y os explican las constelaciones con un puntero láser. Nosotros la reservamos por **GetYourGuide**. Precio: *(por confirmar)*{: .por-confirmar}.
+> La Palma es Reserva Starlight: su cielo está protegido por ley contra la contaminación lumínica. Contratad la observación con un **guía Starlight** acreditado: ellos llevan los telescopios y os explican las constelaciones con un puntero láser. Nosotros la reservamos por **GetYourGuide**: **50 € por persona**. La hizo en inglés **Ovidiu**, un guía muy agradable.
 {: .truco}
+
+> **Nuestra historia con las estrellas.** La teníamos reservada para el 17, el día que llegamos. Empezamos la actividad, pero a la hora se llenó todo de nubes y empezó a chispear. Ovidiu nos dejó repetirla otro día, y en este segundo intento triunfamos: hizo un tiempazo. Si os toca mal tiempo, preguntad si se puede cambiar de día.
+{: .cita}
 
 > En el Llano del Jable, a unos 1.300 metros de altura, hace frío de noche en noviembre. Llevad abrigo, gorro y algo caliente.
 {: .ojo}
@@ -126,7 +130,7 @@ Volvimos a comer y a descansar a la casa, para coger fuerzas para la noche.
 
 ![Silueta frente al atardecer naranja sobre el mar de nubes en el Llano del Jable](imagenes/atardecer-mar-de-nubes-llano-del-jable.jpg)
 
-![El guía Starlight con su telescopio en el Llano del Jable, sobre la arena volcánica y con las nubes en el valle](imagenes/observacion-estrellas-llano-del-jable.jpg)
+![Ovidiu, el guía, con su telescopio en el primer intento, cuando las nubes empezaban a cubrirlo todo](imagenes/observacion-estrellas-llano-del-jable.jpg)
 
 ### Día 3: Cerámica, la ruta de los volcanes y las Salinas
 
@@ -134,7 +138,7 @@ Volvimos a comer y a descansar a la casa, para coger fuerzas para la noche.
 
 Después, la **ruta desde el Volcán de San Antonio hasta el Faro de Fuencaliente**, de unos 6 km, pasando por el **Volcán Teneguía**. Es casi todo bajada, entre lava, picón negro y viñedos.
 
-> El Volcán de San Antonio tiene un centro de visitantes, y la entrada es de pago; precio actual *(por confirmar)*{: .por-confirmar}. La ruta termina lejos del coche: organizad la vuelta antes de empezar (taxi o un conductor que os recoja abajo).
+> No entramos en el centro de visitantes del Volcán de San Antonio, que es de pago: hicimos la ruta por fuera, bajando hacia las Salinas. Chulísima, pero **no hay nada de sombra**: llevad gorra y agua. La ruta termina lejos del coche, así que organizad la vuelta antes de empezar (taxi o un conductor que os recoja abajo).
 {: .truco}
 
 ☀️ **Tarde:** visita a las **Salinas de Fuencaliente**, junto al faro, y **bañito** en la **Playa de Echentive** (Playa Nueva), una playa que se formó con la erupción del Teneguía en 1971.
@@ -189,6 +193,9 @@ Después, la **ruta desde el Volcán de San Antonio hasta el Faro de Fuencalient
 
 🌅 **Mañana:** **Bosque de Los Tilos**, otra laurisilva preciosa. Desde el centro de visitantes subimos al **Mirador del Espigón Atravesado**: son unos 2,5 km de subida por el bosque, y el último tramo es estrecho y con escaleras. Paramos también en el **Mirador de Las Barandas**.
 
+> **La cascada de Los Tilos estaba cerrada** cuando fuimos, por un temporal de las semanas anteriores, y no pudimos verla. Antes de ir, preguntad en el centro de visitantes qué senderos están abiertos.
+{: .ojo}
+
 ☀️ **Mediodía:** comida en **Barlovento**.
 
 ☀️ **Tarde:** baño en las **piscinas naturales de La Fajana**, en Barlovento. Después bajamos a **Los Sauces**.
@@ -234,6 +241,7 @@ Pagamos **565 € por la semana completa**, para los dos.
 - **Coche**: imprescindible. Las carreteras son de montaña: contad con más tiempo del que marca el mapa.
 - **Ropa**: abrigo de verdad para el Roque y los miradores de estrellas, aunque en la costa haga calor. Calzado de montaña para las rutas.
 - **Reservas**: aparcamiento de La Cumbrecita, observación de estrellas y, si queréis, visita a los telescopios.
+- **Sol en las rutas del sur**: la ruta de los volcanes no tiene sombra. Gorra, crema y agua.
 - **Atardeceres**: subid por encima de las nubes. El Llano del Jable y el Roque de los Muchachos son los mejores.
 - **Rutas lineales**: en la ruta de los volcanes, planificad cómo volver al coche.
 - **Baños**: en las playas y piscinas naturales, mirad antes el estado del mar.
