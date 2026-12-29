@@ -55,6 +55,7 @@ galeria:
   - { archivo: imagenes/cascada-cubo-de-la-galga.jpg, texto: "Una cascada en la laurisilva del Cubo de la Galga" }
   - { archivo: imagenes/playa-de-nogales.jpg, texto: "La Playa de Nogales y sus acantilados verdes" }
   - { archivo: imagenes/atardecer-mar-de-nubes-llano-del-jable.jpg, texto: "Atardecer sobre el mar de nubes en el Llano del Jable" }
+  - { archivo: imagenes/volcan-cumbre-vieja-mar-de-nubes.jpg, texto: "El volcán de Cumbre Vieja entre el mar de nubes" }
   - { archivo: imagenes/observacion-estrellas-llano-del-jable.jpg, texto: "Ovidiu, nuestro guía de estrellas, con su telescopio en el primer intento" }
   - { archivo: imagenes/atardecer-salinas-fuencaliente.jpg, texto: "Las Salinas y los faros de Fuencaliente al atardecer" }
   - { archivo: imagenes/caldera-de-taburiente-cumbrecita.jpg, texto: "La Caldera de Taburiente desde La Cumbrecita" }
@@ -62,6 +63,8 @@ galeria:
   - { archivo: imagenes/portada.jpg, texto: "La Caldera y el mar de nubes desde el Roque de los Muchachos" }
   - { archivo: imagenes/atardecer-roque-de-los-muchachos.jpg, texto: "Atardecer en el Roque de los Muchachos" }
   - { archivo: imagenes/rocas-roque-de-los-muchachos.jpg, texto: "Nuestras sombras en las rocas del Roque, con la luna asomando" }
+  - { archivo: imagenes/roques-cima-roque-de-los-muchachos.jpg, texto: "Los roques de la cima del Roque de los Muchachos" }
+  - { archivo: imagenes/plataneras-norte.jpg, texto: "Plátanos de Canarias, aún verdes" }
 ultima_revision: 2026-12-29
 ---
 
@@ -103,7 +106,9 @@ Llegamos el 17 de noviembre y volvimos el 24. Estos son los seis días completos
 
 🌙 **Atardecer:** en la **Playa de Los Cancajos**, de arena negra y muy cerca del aeropuerto.
 
-<!-- FOTO: Santa Cruz de La Palma o el Mirador de La Concepción -->
+![Una iglesia blanca con esquinas de piedra volcánica negra y balcón de madera canario](imagenes/iglesia-dia-1.jpg)
+
+![Dos arepas rellenas, con queso rallado, en una mesa de colores](imagenes/arepas.jpg)
 
 ### Día 2: Laurisilva del Cubo de la Galga y noche de estrellas
 
@@ -131,6 +136,12 @@ Volvimos a comer y a descansar a la casa, para coger fuerzas para la noche.
 ![Silueta frente al atardecer naranja sobre el mar de nubes en el Llano del Jable](imagenes/atardecer-mar-de-nubes-llano-del-jable.jpg)
 
 ![Ovidiu, el guía, con su telescopio en el primer intento, cuando las nubes empezaban a cubrirlo todo](imagenes/observacion-estrellas-llano-del-jable.jpg)
+
+![Sentada frente al sol poniéndose sobre el mar de nubes, entre pinos y arena volcánica](imagenes/atardecer-mar-de-nubes-sentada.jpg)
+
+<video src="imagenes/atardecer-mar-de-nubes-video.mp4" autoplay muted loop playsinline style="width:100%;max-width:480px;display:block;margin:1rem auto;border-radius:12px" aria-label="Vídeo corto del atardecer sobre el mar de nubes"></video>
+
+![El cono del volcán de Cumbre Vieja asomando entre el mar de nubes al atardecer, rodeado de pinos](imagenes/volcan-cumbre-vieja-mar-de-nubes.jpg)
 
 ### Día 3: Cerámica, la ruta de los volcanes y las Salinas
 
@@ -192,6 +203,8 @@ Después, la **ruta desde el Volcán de San Antonio hasta el Faro de Fuencalient
 
 ![Nuestras sombras sobre las rocas rojizas del Roque, con la luna en el cielo](imagenes/rocas-roque-de-los-muchachos.jpg)
 
+![Los roques de lava que dan nombre a la cima del Roque de los Muchachos, bajo un cielo de nubes deshilachadas](imagenes/roques-cima-roque-de-los-muchachos.jpg)
+
 ### Día 6: Los Tilos, Barlovento y Charco Azul
 
 🌅 **Mañana:** **Bosque de Los Tilos**, otra laurisilva preciosa. Desde el centro de visitantes subimos al **Mirador del Espigón Atravesado**: son unos 2,5 km de subida por el bosque, y el último tramo es estrecho y con escaleras. Paramos también en el **Mirador de Las Barandas**.
@@ -204,6 +217,12 @@ Después, la **ruta desde el Volcán de San Antonio hasta el Faro de Fuencalient
 ☀️ **Tarde:** baño en las **piscinas naturales de La Fajana**, en Barlovento. Después bajamos a **Los Sauces**.
 
 🌙 **Atardecer:** paseo por **San Andrés**, un pueblecito con mucho encanto, y por el **Charco Azul**, otras piscinas naturales en la costa.
+
+![Iglesia blanca con torre y dos palmeras en el norte de la isla](imagenes/iglesia-norte.jpg)
+
+![Carne de cabra guisada con papas, la comida de ese día](imagenes/carne-de-cabra-con-papas.jpg)
+
+![Una piña de plátanos verdes en una platanera](imagenes/plataneras-norte.jpg)
 
 <!-- FOTO: Mirador del Espigón Atravesado -->
 <!-- FOTO: Piscinas naturales de La Fajana -->
