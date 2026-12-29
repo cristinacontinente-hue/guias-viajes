@@ -138,10 +138,13 @@ Volvimos a comer y a descansar a la casa, para coger fuerzas para la noche.
 
 Después, la **ruta desde el Volcán de San Antonio hasta el Faro de Fuencaliente**, de unos 6 km, pasando por el **Volcán Teneguía**. Es casi todo bajada, entre lava, picón negro y viñedos.
 
-> No entramos en el centro de visitantes del Volcán de San Antonio, que es de pago: hicimos la ruta por fuera, bajando hacia las Salinas. Chulísima, pero **no hay nada de sombra**: llevad gorra y agua. La ruta termina lejos del coche, así que organizad la vuelta antes de empezar (taxi o un conductor que os recoja abajo).
+> No entramos en el centro de visitantes del Volcán de San Antonio, que es de pago: hicimos la ruta por fuera, bajando hacia las Salinas. Chulísima, pero **no hay nada de sombra**: llevad gorra y agua. La ruta termina lejos del coche.
 {: .truco}
 
-☀️ **Tarde:** visita a las **Salinas de Fuencaliente**, junto al faro, y **bañito** en la **Playa de Echentive** (Playa Nueva), una playa que se formó con la erupción del Teneguía en 1971.
+> **Para volver al coche, cogimos la guagua.** Dejamos el coche junto al Volcán de San Antonio y, al llegar abajo, subimos en guagua (autobús). La **línea 23** (Faro de Fuencaliente – Los Canarios) para en el Faro, en la Playa de Echentive y en el Volcán de San Antonio, pero pasa pocas veces al día. Nosotros tuvimos suerte: llegamos abajo y llegó la guagua. **Mirad bien los horarios antes de empezar la ruta.**
+{: .ojo}
+
+☀️ **Tarde:** ya con el coche, bajamos de nuevo tranquilamente a la costa: visita a las **Salinas de Fuencaliente**, junto al faro, y **bañito** en la **Playa de Echentive** (Playa Nueva), una playa que se formó con la erupción del Teneguía en 1971.
 
 🌙 **Atardecer:** en las **Salinas de Fuencaliente**, con el faro y el mar.
 
@@ -243,7 +246,7 @@ Pagamos **565 € por la semana completa**, para los dos.
 - **Reservas**: aparcamiento de La Cumbrecita, observación de estrellas y, si queréis, visita a los telescopios.
 - **Sol en las rutas del sur**: la ruta de los volcanes no tiene sombra. Gorra, crema y agua.
 - **Atardeceres**: subid por encima de las nubes. El Llano del Jable y el Roque de los Muchachos son los mejores.
-- **Rutas lineales**: en la ruta de los volcanes, planificad cómo volver al coche.
+- **Rutas lineales**: en la ruta de los volcanes, mirad los horarios de la guagua (línea 23) para volver al coche.
 - **Baños**: en las playas y piscinas naturales, mirad antes el estado del mar.
 
 ## Galería
@@ -264,4 +267,5 @@ Pagamos **565 € por la semana completa**, para los dos.
 - [Centro de Visitantes del Volcán de San Antonio (Turismo de La Palma)](https://visitlapalma.es/en/recursos_culturales/centro-de-visitantes-volcan-de-san-antonio/)
 - [Playa de Echentive (Turismo de La Palma)](https://visitlapalma.es/en/playas/playa-echentive)
 - [Charco Azul (Turismo de La Palma)](https://visitlapalma.es/en/playas/piscinas-naturales-del-charco-azul/)
+- [Guaguas y taxis en La Palma (Turismo de La Palma)](https://visitlapalma.es/en/guaguas-y-taxis/)
 - [Cicar: alquiler de coches](https://www.cicar.com/)
