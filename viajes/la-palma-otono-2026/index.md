@@ -102,7 +102,7 @@ Volvimos a comer y a descansar a la casa, para coger fuerzas para la noche.
 
 🌙 **Atardecer y noche:** en el **Mirador astronómico del Llano del Jable**, en El Paso. Desde allí se ven el **volcán de Cumbre Vieja** y las nubes cubriendo el valle de Aridane. El atardecer con mar de nubes fue espectacular. Después hicimos la **observación de estrellas con un guía oficial**, una de las cosas que más nos gustaron del viaje.
 
-> La Palma es Reserva Starlight: su cielo está protegido por ley contra la contaminación lumínica. Contratad la observación con un **guía Starlight** acreditado: ellos llevan los telescopios y os explican las constelaciones con un puntero láser. Empresa con la que fuimos y precio: *(por confirmar)*{: .por-confirmar}.
+> La Palma es Reserva Starlight: su cielo está protegido por ley contra la contaminación lumínica. Contratad la observación con un **guía Starlight** acreditado: ellos llevan los telescopios y os explican las constelaciones con un puntero láser. Nosotros la reservamos por **GetYourGuide**. Precio: *(por confirmar)*{: .por-confirmar}.
 {: .truco}
 
 > En el Llano del Jable, a unos 1.300 metros de altura, hace frío de noche en noviembre. Llevad abrigo, gorro y algo caliente.
@@ -134,7 +134,7 @@ Después, la **ruta desde el Volcán de San Antonio hasta el Faro de Fuencalient
 
 🌅 **Mañana:** café en **La Marmota**, en **Tazacorte**, y paseo por el **puerto y la playa de Tazacorte**. Después subimos al **Mirador de El Time**, con vistas a los plataneros y a todo el valle.
 
-☀️ **Mediodía:** paseo por **Los Llanos de Aridane** y comida en **El Paso**. Restaurante: *(por confirmar)*{: .por-confirmar}.
+☀️ **Mediodía:** paseo por **Los Llanos de Aridane** y comida en **El Paso**.
 
 ☀️ **Tarde:** a la **Caldera de Taburiente**, por el **Mirador de La Cumbrecita**. Desde allí hicimos la **ruta circular** que pasa por el **Mirador de Lomo de las Chozas** y el **Mirador de los Roques**, con vistas al interior de la Caldera.
 
@@ -146,7 +146,7 @@ Después, la **ruta desde el Volcán de San Antonio hasta el Faro de Fuencalient
 
 ### Día 5: Roque de los Muchachos
 
-🌅 **Mañana:** subida al **Roque de los Muchachos**, el punto más alto de la isla. Paseamos hasta el **Mirador del Espigón del Roque**, asomado a la Caldera.
+🌅 **Mañana:** subida al **Roque de los Muchachos**, el punto más alto de la isla. Paseamos hasta el **Mirador del Espigón del Roque**, asomado a la Caldera. Arriba no hay dónde comer, así que nos llevamos bocadillos.
 
 ☀️ **Tarde:** **ruta de ida y vuelta hasta el Mirador de Los Andenes**, por el borde de la Caldera. Fue la ruta más espectacular del viaje. Después, paseo entre los **telescopios** del observatorio.
 
@@ -165,7 +165,7 @@ Después, la **ruta desde el Volcán de San Antonio hasta el Faro de Fuencalient
 
 🌅 **Mañana:** **Bosque de Los Tilos**, otra laurisilva preciosa. Desde el centro de visitantes subimos al **Mirador del Espigón Atravesado**: son unos 2,5 km de subida por el bosque, y el último tramo es estrecho y con escaleras. Paramos también en el **Mirador de Las Barandas**.
 
-☀️ **Mediodía:** comida en **Barlovento**. Restaurante: *(por confirmar)*{: .por-confirmar}.
+☀️ **Mediodía:** comida en **Barlovento**.
 
 ☀️ **Tarde:** baño en las **piscinas naturales de La Fajana**, en Barlovento. Después bajamos a **Los Sauces**.
 
@@ -176,13 +176,17 @@ Después, la **ruta desde el Volcán de San Antonio hasta el Faro de Fuencalient
 
 ## Dónde comer
 
+Comimos sencillo y bien, sobre todo en **areperas**: en La Palma hay muchas, por la relación de la isla con Venezuela.
+
 | Sitio | Qué pedir | Comentario |
 |---|---|---|
+| **+ K Café** | Arepas | Nuestro favorito: repetimos dos días. ¡Nos encantaron sus arepas! |
+| **Bar Cafetería El Jardín** | Comida casera | Un día de comida |
+| **Bar Parada** | Bocadillos | Para algo rápido |
 | **La Marmota** (Tazacorte) | Café | Parada del día 4 |
-| Restaurante en **El Paso** *(por confirmar)*{: .por-confirmar} | | Comida del día 4 |
-| Restaurante en **Barlovento** *(por confirmar)*{: .por-confirmar} | | Comida del día 6 |
 
-Algunos días comimos en la casa rural, que tiene barbacoa: muy cómodo para descansar a mediodía.
+> **Comer en casa también es un planazo.** Un día hicimos barbacoa en la casa rural, y por las noches cenábamos allí con la compra del supermercado. Para el día del Roque, llevad bocadillos: arriba no hay restaurantes.
+{: .truco}
 
 ## Dónde dormir
 
