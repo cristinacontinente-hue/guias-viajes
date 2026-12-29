@@ -139,8 +139,6 @@ Volvimos a comer y a descansar a la casa, para coger fuerzas para la noche.
 
 ![Sentada frente al sol poniéndose sobre el mar de nubes, entre pinos y arena volcánica](imagenes/atardecer-mar-de-nubes-sentada.jpg)
 
-<video src="imagenes/atardecer-mar-de-nubes-video.mp4" autoplay muted loop playsinline style="width:100%;max-width:480px;display:block;margin:1rem auto;border-radius:12px" aria-label="Vídeo corto del atardecer sobre el mar de nubes"></video>
-
 ![El cono del volcán de Cumbre Vieja asomando entre el mar de nubes al atardecer, rodeado de pinos](imagenes/volcan-cumbre-vieja-mar-de-nubes.jpg)
 
 ### Día 3: Cerámica, la ruta de los volcanes y las Salinas
